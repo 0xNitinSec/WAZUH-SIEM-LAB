@@ -29,9 +29,17 @@ The dashboard showed three **Logon Failure – Unknown user or bad password** al
 
 ## Screenshots
 
-- Agent active in the Wazuh dashboard
-- Windows events received from the agent
-- Failed login alerts for Event ID 4625
+### Agent active in the Wazuh dashboard
+
+![Agent active](screenshots/01-agent-active.jpg)
+
+### Windows events received from the agent
+
+![Windows events](screenshots/02-windows-events.jpg)
+
+### Failed login alerts for Event ID 4625
+
+![Failed login alerts](screenshots/03-failed-login-alerts-4625.jpg)
 
 ## Skills practiced
 
